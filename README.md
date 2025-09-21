@@ -1,4 +1,4 @@
-# 🛒 Shopping Cart Sales Dashboard (Power BI)
+# Shopping Cart Sales Dashboard (Power BI)
 
 This project showcases an **interactive Power BI dashboard** built to analyze e-commerce sales performance across customers, products, geography, and time.  
 
